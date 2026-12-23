@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/RScode-ai/leetcode-dsa/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/RScode-ai/leetcode-dsa/tree/master/0014-longest-common-prefix) |
 | [0033-search-in-rotated-sorted-array](https://github.com/RScode-ai/leetcode-dsa/tree/master/0033-search-in-rotated-sorted-array) |
+| [1929-concatenation-of-array](https://github.com/RScode-ai/leetcode-dsa/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -23,4 +24,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/RScode-ai/leetcode-dsa/tree/master/0033-search-in-rotated-sorted-array) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/RScode-ai/leetcode-dsa/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
